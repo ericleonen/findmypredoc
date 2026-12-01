@@ -9,15 +9,15 @@ Postgres database, which a read-only API serves to a filterable web frontend.
 ## Recent postings
 
 <!-- RECENT_POSTINGS:START -->
+- **Harvard University, Graduate School of Education** — [Pre-doctoral Fellow](https://bit.ly/4tpiWuh)
+- **University of California, Berkeley** — [Empirical Researcher](https://bit.ly/4f6Q3gD)
 - **ESMT Berlin** — [Predoctoral Researcher (gn)](https://econjobmarket.org/positions/12899)
 - **University of Oxford** — [Predoctoral Research Fellow](https://econjobmarket.org/positions/13055)
 - **Yale University, School of Management** — [Postgraduate Associate in Organizational Behavior](https://bit.ly/4l2hig0)
-- **China Europe International Business School (CEIBS)** — [Full-time Pre-doctoral Research Assistant in Financial Markets](https://bit.ly/4iVcmXI)
-- **Case Western Reserve University** — [Research Associate](https://bit.ly/4fgCYRV)
 <!-- RECENT_POSTINGS:END -->
 
 <!-- LAST_RAN:START -->
-Last ran: 2026-11-29 20:30 UTC
+Last ran: 2026-12-01 02:01 UTC
 <!-- LAST_RAN:END -->
 
 *(Updated automatically by the daily ingestion job — see `.github/workflows/ingest.yml`.)*
