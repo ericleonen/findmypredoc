@@ -9,15 +9,15 @@ Postgres database, which a read-only API serves to a filterable web frontend.
 ## Recent postings
 
 <!-- RECENT_POSTINGS:START -->
-- **London School of Economics and Political Science** — [Research Assistant](https://bit.ly/4lsIvZy)
-- **The University of Texas at Austin** — [Predoctoral Fellow](https://bit.ly/4Bo6DBv)
-- **Harvard University** — [Research Associate, Laboratory for Innovation Science at Harvard, Division of Research and Faculty Development](https://bit.ly/4zS7EjR)
-- **Northwestern University** — [Pre-Doctoral Fellow in Economics Research](https://bit.ly/4Apqgck)
-- **Harvard University, Graduate School of Education** — [Pre-doctoral Fellow](https://bit.ly/4tpiWuh)
+- **Massachusetts Institute of Technology** — [Pre-doctoral Researcher - Technical Associate I](https://bit.ly/3XEbS19)
+- **Massachusetts Institute of Technology, Sloan School of Management** — [Pre-doctoral Researcher - Technical Associate](https://bit.ly/3Xs5DgY)
+- **Massachusetts Institute of Technology** — [Technical Associate 1 - Computer Science](https://bit.ly/4AHRTNM)
+- **Harvard University** — [Pre-Doctoral Fellowship in Economic History and Quantitative Methods](https://academicpositions.harvard.edu/postings/17181)
+- **Harvard University** — [Pre-Doctoral Fellow in Urban and Housing Economics](https://academicpositions.harvard.edu/postings/17169)
 <!-- RECENT_POSTINGS:END -->
 
 <!-- LAST_RAN:START -->
-Last ran: 2026-12-08 02:01 UTC
+Last ran: 2026-12-12 05:54 UTC
 <!-- LAST_RAN:END -->
 
 *(Updated automatically by the daily ingestion job — see `.github/workflows/ingest.yml`.)*
